@@ -1,0 +1,34 @@
+<div class="links">
+  <!-- routerLinkActive="active" -->
+  <!-- Add active route stylings with providing CSS class .active to routerLinkAtive attribute -->
+
+  <!-- Add routerLinkActiveOptions=“{exact: true}“
+  to avoid both routes marked as active because they both starts with /settings -->
+
+  <!-- Routes with lazy loading -->
+  <!-- This allow to load destination component only when route link is clicked. Lazy loading if you want to make you boundle 
+   smaller and aplication loading faster -->
+
+  <a routerLink="/dashboard" routerLinkActive="active">Daskboard</a>
+  <a routerLink="/products" routerLinkActive="active">Products</a>
+  <a routerLink="/settings" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Settings</a>
+  <a routerLink="/settings/profile" routerLinkActive="active">Settings child route</a>
+  <a routerLink="/pages" routerLinkActive="active">Page</a>  
+  <a routerLink="/lazy-loading" routerLinkActive="active">Lazy loading component</a>
+  <a routerLink="/for-loged-in-user-only" routerLinkActive="active">For loged in user only</a>
+  <button (click)="SetLogedIn()">SetLogedIn</button>
+  <button (click)="SetLogedOut()">SetLogedOut</button>
+</div>
+
+<br>
+
+<router-outlet></router-outlet>
+
+
+<!-- Programatic navigation -->
+<button (click)="goToProductPage()">Programatic navigation</button>
+
+<br>
+<br>
+<!-- Programatic navigation with params -->
+<button (click)="goToProductPageWithParams()">Programatic navigation with params</button>

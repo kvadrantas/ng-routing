@@ -1,0 +1,9 @@
+.links {
+    display: flex;
+    column-gap: 20px;
+}
+
+.active {
+    color: salmon;
+    text-decoration: underline;
+}
